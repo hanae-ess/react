@@ -1,5 +1,5 @@
 import { useState } from "react";
-
+import Navbar from "./Navbar";
 
 function Counter() {
   const [count, setCount] = useState(0);
@@ -18,6 +18,8 @@ function Counter() {
 
   return (
     <div className="container">
+
+      <Navbar />
       <h1>Counter App</h1>
       <h2>{count}</h2>
 

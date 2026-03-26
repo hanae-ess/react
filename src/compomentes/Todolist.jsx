@@ -1,4 +1,5 @@
 import { useState } from "react";
+import Navbar from "./Navbar";
 
 function TodoList() {
   const [task, setTask] = useState("");         
@@ -17,6 +18,12 @@ function TodoList() {
 
   return (
     <div className="container">
+
+    <Navbar />
+
+
+
+
       <h1>Todo List</h1>
       <input
         type="text"
